@@ -1,0 +1,404 @@
+NERDS names: 376 changes, 26 kept, 0 warnings
+
+rust  apps/vectorcraft-cli/src/main.rs:73  '\\\r\nvectorcraft-cli — VectorCraft automation\r\n\r\nUSAGE:\r\n  vectorcraft-cli --safe-mode SUBCO' -> '\\\r\nvectorcraft-cli — NERDS Vector automation\r\n\r\nUSAGE:\r\n  vectorcraft-cli --safe-mode SUBC'
+rust  apps/vectorcraft-cli/src/main.rs:479  'The PDF embeds the native VectorCraft document as an attachment (preserveEditing).' -> 'The PDF embeds the native NERDS Vector document as an attachment (preserveEditing).'
+rust  apps/vectorcraft-cli/src/perf.rs:487  'VectorCraft performance budgets — {n} paths, {cores} cores, {label} {}' -> 'NERDS Vector performance budgets — {n} paths, {cores} cores, {label} {}'
+kept  apps/vectorcraft-thumbnail-handler/src/com.rs:179  let path = path.join("VectorCraft").join("Thumbnails");
+rust  apps/vectorcraft-thumbnail-handler/src/lib.rs:47  'VectorCraft document thumbnail handler' -> 'NERDS Vector document thumbnail handler'
+rust  apps/vectorcraft/build.rs:55  'VectorCraft Nightly' -> 'NERDS Vector Nightly'
+rust  apps/vectorcraft/build.rs:55  'VectorCraft' -> 'NERDS Vector'
+rust  apps/vectorcraft/build.rs:56  'VectorCraft Nightly vector illustration editor' -> 'NERDS Vector Nightly vector illustration editor'
+rust  apps/vectorcraft/build.rs:56  'VectorCraft vector illustration editor' -> 'NERDS Vector vector illustration editor'
+rust  apps/vectorcraft/build.rs:57  'Learning Machines LLC' -> 'NERDS Craft'
+rust  apps/vectorcraft/src/app.rs:150  'The graphics device was lost: unsaved changes are kept for Data Recovery. Save your docume' -> 'The graphics device was lost: unsaved changes are kept for Data Recovery. Save your docume'
+rust  apps/vectorcraft/src/app.rs:152  'The graphics device was lost: save your documents and restart VectorCraft' -> 'The graphics device was lost: save your documents and restart NERDS Vector'
+rust  apps/vectorcraft/src/build_flavor.rs:16  'Open VectorCraft Nightly from ArtCraft Launcher' -> 'Open NERDS Vector Nightly from ArtCraft Launcher'
+rust  apps/vectorcraft/src/build_flavor.rs:17  'This is a stable VectorCraft build; nightly-v1 requires the nightly build' -> 'This is a stable NERDS Vector build; nightly-v1 requires the nightly build'
+rust  apps/vectorcraft/src/clipboard.rs:1550  'the system clipboard is unavailable ({why}): Copy and Paste stay inside VectorCraft' -> 'the system clipboard is unavailable ({why}): Copy and Paste stay inside NERDS Vector'
+rust  apps/vectorcraft/src/gpu.rs:712  "{START_FILE}: another VectorCraft is starting, so this start isn't recorded" -> "{START_FILE}: another NERDS Vector is starting, so this start isn't recorded"
+rust  apps/vectorcraft/src/hang_watch.rs:139  'VectorCraft {} on {} {}\\nWindow system: {}; desktop: {}; session type: {}; Flatpak: {}\\nGr' -> 'NERDS Vector {} on {} {}\\nWindow system: {}; desktop: {}; session type: {}; Flatpak: {}\\nG'
+rust  apps/vectorcraft/src/hang_watch.rs:186  'VectorCraft hang report, {}\\nThe interface thread has not moved on for {:.1} s.\\nStage: {}' -> 'NERDS Vector hang report, {}\\nThe interface thread has not moved on for {:.1} s.\\nStage: {'
+rust  apps/vectorcraft/src/hang_watch.rs:209  "VectorCraft troubleshooting info, {}\\n{}{}\\nThis session's last hang report:\\n{}\\nThe hang" -> "NERDS Vector troubleshooting info, {}\\n{}{}\\nThis session's last hang report:\\n{}\\nThe han"
+kept  apps/vectorcraft/src/host_services.rs:340  let p = f.join("ArtCraft").join("PhotoCraft").join("photocraft.exe");
+rust  apps/vectorcraft/src/main.rs:252  '\\\r\nUsage: vectorcraft [options] [files…]\r\n\r\nOpens the VectorCraft desktop app with the giv' -> '\\\r\nUsage: vectorcraft [options] [files…]\r\n\r\nOpens the NERDS Vector desktop app with the gi'
+rust  apps/vectorcraft/src/main.rs:345  'VectorCraft {}\\n' -> 'NERDS Vector {}\\n'
+rust  apps/vectorcraft/src/main.rs:422  'VectorCraft launch profile: {error}' -> 'NERDS Vector launch profile: {error}'
+rust  apps/vectorcraft/src/main.rs:427  'VectorCraft Nightly: open it from ArtCraft Launcher, which starts it in its own profile' -> 'NERDS Vector Nightly: open it from ArtCraft Launcher, which starts it in its own profile'
+rust  apps/vectorcraft/src/main.rs:442  'VectorCraft {}\\n' -> 'NERDS Vector {}\\n'
+rust  apps/vectorcraft/src/main.rs:537  'VectorCraft {} ({})' -> 'NERDS Vector {} ({})'
+rust  apps/vectorcraft/src/main.rs:613  'VectorCraft {}, log file {}' -> 'NERDS Vector {}, log file {}'
+rust  apps/vectorcraft/src/main.rs:928  "The graphics processor tried first couldn't show the window, so VectorCraft started again " -> "The graphics processor tried first couldn't show the window, so NERDS Vector started again"
+rust  apps/vectorcraft/src/main.rs:932  "The graphics processor tried first couldn't show the window, so VectorCraft started again " -> "The graphics processor tried first couldn't show the window, so NERDS Vector started again"
+rust  apps/vectorcraft/src/main.rs:938  'The last start of VectorCraft ended on {name} before its window appeared, so it started on' -> 'The last start of NERDS Vector ended on {name} before its window appeared, so it started o'
+rust  apps/vectorcraft/src/main.rs:941  'The last start of VectorCraft ended while it listed the graphics processors, so it started' -> 'The last start of NERDS Vector ended while it listed the graphics processors, so it starte'
+rust  apps/vectorcraft/src/main.rs:985  'The previous VectorCraft Nightly session did not finish normally. Nothing has been sent an' -> 'The previous NERDS Vector Nightly session did not finish normally. Nothing has been sent a'
+rust  apps/vectorcraft/src/main.rs:1074  'VectorCraft stopped: {e}' -> 'NERDS Vector stopped: {e}'
+kept  apps/vectorcraft/src/printing/direct_pdf.rs:58  name.push_str("VectorCraft");
+rust  apps/vectorcraft/src/profile.rs:85  'VectorCraft' -> 'NERDS Vector'
+kept  apps/vectorcraft/src/profile_root.rs:117  .map(|key| required_base(env, key).map(|p| p.join("VectorCraft")))
+kept  apps/vectorcraft/src/profile_root.rs:122  roots.push(required_base(env, "LOCALAPPDATA")?.join("Programs").join("ArtCraft").join("VectorCraft"));
+kept  apps/vectorcraft/src/profile_root.rs:125  roots.push(absolute(PathBuf::from(base), key)?.join("ArtCraft").join("VectorCraft"));
+kept  apps/vectorcraft/src/profile_root.rs:138  roots.push(required_base(env, "HOME")?.join(".config").join("VectorCraft"));
+rust  apps/vectorcraft/src/profile_root.rs:338  'the nightly root must not use a portable VectorCraft installation or its VectorCraftData s' -> 'the nightly root must not use a portable NERDS Vector installation or its VectorCraftData '
+rust  apps/vectorcraft/src/single_instance.rs:99  'no running VectorCraft to hand files to ({e})' -> 'no running NERDS Vector to hand files to ({e})'
+rust  apps/vectorcraft/src/single_instance.rs:146  "couldn't start VectorCraft with plug-ins for the files another launch opened: {e}" -> "couldn't start NERDS Vector with plug-ins for the files another launch opened: {e}"
+rust  apps/vectorcraft/src/single_instance.rs:217  "the listener isn't VectorCraft" -> "the listener isn't NERDS Vector"
+rust  apps/vectorcraft/src/single_instance.rs:229  'files opened while VectorCraft runs will open in another window: {e}' -> 'files opened while NERDS Vector runs will open in another window: {e}'
+rust  crates/cad/src/hpgl/plot.rs:1324  "{n} instruction{} of kinds VectorCraft doesn't read {} skipped" -> "{n} instruction{} of kinds NERDS Vector doesn't read {} skipped"
+rust  crates/color/src/cms.rs:41  'VectorCraft Generic CMYK (SWOP-like)' -> 'NERDS Vector Generic CMYK (SWOP-like)'
+rust  crates/color/src/cms.rs:44  'VectorCraft Coated CMYK (FOGRA51)' -> 'NERDS Vector Coated CMYK (FOGRA51)'
+rust  crates/color/src/cms.rs:47  'VectorCraft Uncoated CMYK (FOGRA52)' -> 'NERDS Vector Uncoated CMYK (FOGRA52)'
+rust  crates/color/src/cms.rs:414  'Computed by VectorCraft from the {} characterization data. Data source: Fogra, www.fogra.o' -> 'Computed by NERDS Vector from the {} characterization data. Data source: Fogra, www.fogra.'
+rust  crates/color/src/palette_io.rs:43  'VectorCraft Swatches (.vcswatches)' -> 'NERDS Vector Swatches (.vcswatches)'
+rust  crates/color/src/palette_io.rs:159  'VectorCraft reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file,' -> 'NERDS Vector reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file'
+rust  crates/doc/src/separated.rs:25  'VectorCraft plate ' -> 'NERDS Vector plate '
+rust  crates/doc/src/separated.rs:28  'VectorCraft plate files' -> 'NERDS Vector plate files'
+rust  crates/doc/src/separated.rs:228  'VectorCraft clip ' -> 'NERDS Vector clip '
+rust  crates/doc/src/twist.rs:30  'VectorCraft ' -> 'NERDS Vector '
+rust  crates/effects/src/catalog.rs:180  '{bend: % (-100..100, 50; with a bend or a distortion, placed gradients move and scale from' -> '{bend: % (-100..100, 50; with a bend or a distortion, placed gradients move and scale from'
+rust  crates/effects/src/catalog.rs:244  '{angle: degrees (0..360, 360), offset: pt (0..100000, 0), edge: left|right, rotationX: deg' -> '{angle: degrees (0..360, 360), offset: pt (0..100000, 0), edge: left|right, rotationX: deg'
+rust  crates/effects/src/catalog.rs:272  '{depth: pt (0..2000, 50), cap: bool (true: solid; false: hollow), bevel: none|classic|roun' -> '{depth: pt (0..2000, 50), cap: bool (true: solid; false: hollow), bevel: none|classic|roun'
+rust  crates/effects/src/catalog.rs:279  '{angle: degrees (0..360, 360; how far the profile sweeps round the axis), cap: bool (true:' -> '{angle: degrees (0..360, 360; how far the profile sweeps round the axis), cap: bool (true:'
+rust  crates/effects/src/catalog.rs:286  '{rotationX: degrees (-180..180, -21.88), rotationY: degrees (-180..180, -23.4), rotationZ:' -> '{rotationX: degrees (-180..180, -21.88), rotationY: degrees (-180..180, -23.4), rotationZ:'
+rust  crates/effects/src/catalog.rs:329  '{scaleH: % (100), scaleV: % (100), moveH: pt (0; right = +), moveV: pt (0; down = +), rota' -> '{scaleH: % (100), scaleV: % (100), moveH: pt (0; right = +), moveV: pt (0; down = +), rota'
+rust  crates/effects/src/catalog.rs:364  '{} type is drawn, exported and expanded as its glyph outlines and stays editable, and the ' -> '{} type is drawn, exported and expanded as its glyph outlines and stays editable, and the '
+rust  crates/effects/src/catalog.rs:415  '{pencilWidth: 1..24 (5; stroke spacing in document units), strokePressure: 0..15 (5; how h' -> '{pencilWidth: 1..24 (5; stroke spacing in document units), strokePressure: 0..15 (5; how h'
+rust  crates/effects/src/catalog.rs:422  '{levels: 2..8 (4; steps per colour channel: more levels, more flat colours), edgeSimplicit' -> '{levels: 2..8 (4; steps per colour channel: more levels, more flat colours), edgeSimplicit'
+rust  crates/effects/src/catalog.rs:429  '{brushSize: 1..10 (2; length of the brush strokes), brushDetail: 0..10 (10; more detail ke' -> '{brushSize: 1..10 (2; length of the brush strokes), brushDetail: 0..10 (10; more detail ke'
+rust  crates/effects/src/catalog.rs:436  '{grain: 0..20 (4; monochrome noise in shadows and midtones), highlightArea: 0..20 (0; wide' -> '{grain: 0..20 (4; monochrome noise in shadows and midtones), highlightArea: 0..20 (0; wide'
+rust  crates/effects/src/catalog.rs:443  '{brushSize: 1..10 (2; wider brush dabs), brushDetail: 0..10 (10; sharper edges and less sm' -> '{brushSize: 1..10 (2; wider brush dabs), brushDetail: 0..10 (10; sharper edges and less sm'
+rust  crates/effects/src/catalog.rs:450  '{glowSize: -24..24 (5; above 0 the light areas glow, below 0 the dark ones; farther from 0' -> '{glowSize: -24..24 (5; above 0 the light areas glow, below 0 the dark ones; farther from 0'
+rust  crates/effects/src/catalog.rs:457  '{brushSize: 1..50 (10; spacing of the dab centers in document units),sharpness: 0..40 (25;' -> '{brushSize: 1..50 (10; spacing of the dab centers in document units),sharpness: 0..40 (25;'
+rust  crates/effects/src/catalog.rs:464  '{strokeSize: 1..50 (10; length of the knife strokes in document units), strokeDetail: 1..3' -> '{strokeSize: 1..50 (10; length of the knife strokes in document units), strokeDetail: 1..3'
+rust  crates/effects/src/catalog.rs:471  '{highlightStrength: 0..20 (20; brighter specular highlights), detail: 0..15 (12; finer wri' -> '{highlightStrength: 0..20 (20; brighter specular highlights), detail: 0..15 (12; finer wri'
+rust  crates/effects/src/catalog.rs:478  '{edgeThickness: 0..10 (2; wider lines), edgeIntensity: 0..10 (1; darker lines, on fainter ' -> '{edgeThickness: 0..10 (2; wider lines), edgeIntensity: 0..10 (1; darker lines, on fainter '
+rust  crates/effects/src/catalog.rs:485  '{strokeLength: 0..40 (6; longer pastel strokes), strokeDetail: 1..20 (10; bristle texture ' -> '{strokeLength: 0..40 (6; longer pastel strokes), strokeDetail: 1..20 (10; bristle texture '
+rust  crates/effects/src/catalog.rs:500  '{strokeLength: 0..10 (2; length of the short diagonal strokes), highlightArea: 0..20 (12; ' -> '{strokeLength: 0..10 (2; length of the short diagonal strokes), highlightArea: 0..20 (12; '
+rust  crates/effects/src/catalog.rs:507  "{brushSize: 0..10 (2; size of the sponge's pores), definition: 0..25 (12; how strongly lig" -> "{brushSize: 0..10 (2; size of the sponge's pores), definition: 0..25 (12; how strongly lig"
+rust  crates/effects/src/catalog.rs:514  '{brushSize: 0..40 (6; wider, softer strokes), textureCoverage: 0..40 (16; more of the reli' -> '{brushSize: 0..40 (6; wider, softer strokes), textureCoverage: 0..40 (16; more of the reli'
+rust  crates/effects/src/catalog.rs:529  '{brushDetail: 1..14 (9; the larger, the more detail stays), shadowIntensity: 0..10 (1; dee' -> '{brushDetail: 1..14 (9; the larger, the more detail stays), shadowIntensity: 0..10 (1; dee'
+rust  crates/effects/src/catalog.rs:634  '{detail: 1..15 (13; the larger, the finer the features that stay), smoothness: 1..15 (3; r' -> '{detail: 1..15 (13; the larger, the finer the features that stay), smoothness: 1..15 (3; r'
+rust  crates/effects/src/catalog.rs:641  '{chalkArea: 0..20 (6; chalk in light areas), charcoalArea: 0..20 (6; charcoal in dark area' -> '{chalkArea: 0..20 (6; chalk in light areas), charcoalArea: 0..20 (6; charcoal in dark area'
+rust  crates/effects/src/catalog.rs:648  "{thickness: 1..7 (1; width of the bold edges and of the strokes' spacing), detail: 0..5 (1" -> "{thickness: 1..7 (1; width of the bold edges and of the strokes' spacing), detail: 0..5 (1"
+rust  crates/effects/src/catalog.rs:655  '{detail: 0..10 (4; finer surface texture), smoothness: 0..10 (4; softer relief before the ' -> '{detail: 0..10 (4; finer surface texture), smoothness: 0..10 (4; softer relief before the '
+rust  crates/effects/src/catalog.rs:662  '{foregroundLevel: 0..20 (12; how far the black crayon reaches from the shadows into the mi' -> '{foregroundLevel: 0..20 (12; how far the black crayon reaches from the shadows into the mi'
+rust  crates/effects/src/catalog.rs:684  "{size: pt 1..12 (1; how far apart the screen's dots, rings or lines are), contrast: 0..50 " -> "{size: pt 1..12 (1; how far apart the screen's dots, rings or lines are), contrast: 0..50 "
+rust  crates/effects/src/catalog.rs:691  '{imageBalance: 0..50 (25; lower tones darken the emboss, higher lighten it), graininess: 0' -> '{imageBalance: 0..50 (25; lower tones darken the emboss, higher lighten it), graininess: 0'
+rust  crates/effects/src/catalog.rs:698  '{detail: 1..24 (7; the larger, the finer the features that copy), darkness: 1..50 (25; the' -> '{detail: 1..24 (7; the larger, the finer the features that copy), darkness: 1..50 (25; the'
+rust  crates/effects/src/catalog.rs:705  '{imageBalance: 1..50 (20; higher values sink more of the image), smoothness: 1..15 (8; hig' -> '{imageBalance: 1..50 (20; higher values sink more of the image), smoothness: 1..15 (8; hig'
+rust  crates/effects/src/catalog.rs:712  '{density: 0..50 (12; finer grain at higher values), foregroundLevel: 0..50 (6; pulls shado' -> '{density: 0..50 (12; finer grain at higher values), foregroundLevel: 0..50 (6; pulls shado'
+rust  crates/effects/src/catalog.rs:719  '{lightDarkBalance: 0..50 (25; the larger, the more of the object prints black), smoothness' -> '{lightDarkBalance: 0..50 (25; the larger, the more of the object prints black), smoothness'
+rust  crates/effects/src/catalog.rs:726  '{imageBalance: 0..50 (25; lower leaves more midtones as ink, higher as paper), smoothness:' -> '{imageBalance: 0..50 (25; lower leaves more midtones as ink, higher as paper), smoothness:'
+rust  crates/effects/src/catalog.rs:733  '{fiberLength: pt 3..50 (15; scale of paper fibers and blotchy daubs), brightness: 0..100 (' -> '{fiberLength: pt 3..50 (15; scale of paper fibers and blotchy daubs), brightness: 0..100 ('
+rust  crates/engine/src/cmd/apiref.rs:49  '# VectorCraft command API reference\\n\\nThis reference lists only the commands that have a ' -> '# NERDS Vector command API reference\\n\\nThis reference lists only the commands that have a'
+rust  crates/engine/src/cmd/arrowheads.rs:58  '{} read the arrowheads file again (a save of it from VectorCraft does this already; under ' -> '{} read the arrowheads file again (a save of it from NERDS Vector does this already; under'
+rust  crates/engine/src/cmd/bevels.rs:59  '{} read the bevels file again (a save of it from VectorCraft does this already) → {count, ' -> '{} read the bevels file again (a save of it from NERDS Vector does this already) → {count,'
+rust  crates/engine/src/cmd/brushlib.rs:76  "{path? | data?: file text | dataBase64?, name?: file name (default: the path's)} load the " -> "{path? | data?: file text | dataBase64?, name?: file name (default: the path's)} load the "
+rust  crates/engine/src/cmd/buildcmds.rs:161  '{id?: image or Image Trace group (default: selection), preset?: name (imageTrace.presets),' -> '{id?: image or Image Trace group (default: selection), preset?: name (imageTrace.presets),'
+rust  crates/engine/src/cmd/buildcmds/trace.rs:306  "the file's version {v} is newer than this version of VectorCraft reads ({TRACE_PRESET_VERS" -> "the file's version {v} is newer than this version of NERDS Vector reads ({TRACE_PRESET_VER"
+rust  crates/engine/src/cmd/clipboard/flavours.rs:212  "{dataBase64 (EMF or WMF bytes), center?: [x, y]} replace the clipboard with the picture's " -> "{dataBase64 (EMF or WMF bytes), center?: [x, y]} replace the clipboard with the picture's "
+rust  crates/engine/src/cmd/colorcmds.rs:163  '{color?: a color (#rrggbbaa and #rgba are refused; default the active Fill or Stroke proxy' -> '{color?: a color (#rrggbbaa and #rgba are refused; default the active Fill or Stroke proxy'
+rust  crates/engine/src/cmd/colormgmt.rs:42  '{rgb?: profile, cmyk?: profile (built in: \\"VectorCraft Generic CMYK (SWOP-like)\\" (defaul' -> '{rgb?: profile, cmyk?: profile (built in: \\"NERDS Vector Generic CMYK (SWOP-like)\\" (defau'
+rust  crates/engine/src/cmd/colormgmt.rs:114  '{path?: file | name?: a setup in the Proof Setups folder next to the preferences (at most ' -> '{path?: file | name?: a setup in the Proof Setups folder next to the preferences (at most '
+rust  crates/engine/src/cmd/colormgmt/proof_file.rs:119  'not a VectorCraft proof setup file' -> 'not a NERDS Vector proof setup file'
+rust  crates/engine/src/cmd/colormgmt/proof_file.rs:123  'the file is version {n}, made by a newer VectorCraft' -> 'the file is version {n}, made by a newer NERDS Vector'
+rust  crates/engine/src/cmd/colormgmt/proof_file.rs:124  'the file has no version VectorCraft reads' -> 'the file has no version NERDS Vector reads'
+rust  crates/engine/src/cmd/effectcmd.rs:100  "{ids?|id?: [..], target?} turn each object's appearance into objects: every fill and strok" -> "{ids?|id?: [..], target?} turn each object's appearance into objects: every fill and strok"
+rust  crates/engine/src/cmd/fileio/affinity/nodes.rs:72  "blend modes VectorCraft doesn't have (Add, Linear Light, Vivid Light, Pin Light, Hard Mix," -> "blend modes NERDS Vector doesn't have (Add, Linear Light, Vivid Light, Pin Light, Hard Mix"
+rust  crates/engine/src/cmd/fileio/affinity/nodes.rs:115  'objects beyond the document range VectorCraft supports (left out)' -> 'objects beyond the document range NERDS Vector supports (left out)'
+rust  crates/engine/src/cmd/fileio/affinity/nodes.rs:122  'objects beyond the document range VectorCraft supports (left out)' -> 'objects beyond the document range NERDS Vector supports (left out)'
+rust  crates/engine/src/cmd/fileio/cdr.rs:23  "CDR text, bitmaps, blends, contours, brush strokes and other objects VectorCraft doesn't r" -> "CDR text, bitmaps, blends, contours, brush strokes and other objects NERDS Vector doesn't "
+rust  crates/engine/src/cmd/fileio/cdr.rs:25  "colors in CDR color models VectorCraft doesn't read were opened as black" -> "colors in CDR color models NERDS Vector doesn't read were opened as black"
+rust  crates/engine/src/cmd/fileio/cdr.rs:35  'CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn' -> 'CMX text, images, rectangles, ellipses, clipping paths and other objects NERDS Vector does'
+rust  crates/engine/src/cmd/fileio/cdr.rs:37  "colors in CMX color models VectorCraft doesn't read were opened as black" -> "colors in CMX color models NERDS Vector doesn't read were opened as black"
+rust  crates/engine/src/cmd/fileio/cdr.rs:102  "CDR {version} drawings can't be opened: VectorCraft reads versions 1 to 27" -> "CDR {version} drawings can't be opened: NERDS Vector reads versions 1 to 27"
+rust  crates/engine/src/cmd/fileio/commands.rs:12  '{path | name | dataBase64 (a file\'s path, or its name with its bytes), pages?: \\"2-3, 5\\" ' -> '{path | name | dataBase64 (a file\'s path, or its name with its bytes), pages?: \\"2-3, 5\\" '
+kept  crates/engine/src/cmd/fileio/formats.rs:384  label: "VectorCraft",
+rust  crates/engine/src/cmd/fileio/formats.rs:488  'VectorCraft Template' -> 'NERDS Vector Template'
+rust  crates/engine/src/cmd/fileio/legacy_ai.rs:118  'a legacy .ai (version 7) keeps layers, groups, compound paths, clipping groups, type, colo' -> 'a legacy .ai (version 7) keeps layers, groups, compound paths, clipping groups, type, colo'
+rust  crates/engine/src/cmd/fileio/load.rs:431  "can't open `{name}`: not a format VectorCraft reads (see document.formats)" -> "can't open `{name}`: not a format NERDS Vector reads (see document.formats)"
+rust  crates/engine/src/cmd/fileio/load.rs:1232  'not an image VectorCraft reads (see document.formats)' -> 'not an image NERDS Vector reads (see document.formats)'
+rust  crates/engine/src/cmd/fileio/load.rs:1400  'VectorCraft clip' -> 'NERDS Vector clip'
+kept  crates/engine/src/cmd/fileio/mesh3d.rs:368  "asset": { "version": "2.0", "generator": "VectorCraft" },
+rust  crates/engine/src/cmd/fileio/native.rs:30  'the format version to write: 4 (current), or 3, 2 or 1 for older VectorCraft versions (1 a' -> 'the format version to write: 4 (current), or 3, 2 or 1 for older NERDS Vector versions (1 '
+rust  crates/engine/src/cmd/fileio/native.rs:118  'pdf (a PDF-compatible .ai carrying the VectorCraft document) or 7 (the legacy, PostScript-' -> 'pdf (a PDF-compatible .ai carrying the NERDS Vector document) or 7 (the legacy, PostScript'
+rust  crates/engine/src/cmd/fileio/pdf.rs:32  '\\"VectorCraft Default\\"' -> '\\"NERDS Vector Default\\"'
+rust  crates/engine/src/cmd/fileio/pdf.rs:51  "embed the native document so VectorCraft reopens the PDF editable (the default preset's ch" -> "embed the native document so NERDS Vector reopens the PDF editable (the default preset's c"
+rust  crates/engine/src/cmd/fileio/pdf.rs:131  '{path?, preset?: \\"VectorCraft Default\\" (built-in or saved: pdf.preset.list), artboard? |' -> '{path?, preset?: \\"NERDS Vector Default\\" (built-in or saved: pdf.preset.list), artboard? '
+rust  crates/engine/src/cmd/fileio/psdlayers.rs:875  "1 layer in blend modes VectorCraft doesn't have came in as Normal: the merge needs more me" -> "1 layer in blend modes NERDS Vector doesn't have came in as Normal: the merge needs more m"
+rust  crates/engine/src/cmd/fileio/psdlayers.rs:876  "{n} layers in blend modes VectorCraft doesn't have came in as Normal: the merge needs more" -> "{n} layers in blend modes NERDS Vector doesn't have came in as Normal: the merge needs mor"
+rust  crates/engine/src/cmd/fileio/psdlayers.rs:885  "layers in blend modes VectorCraft doesn't have ({modes}) were merged with the layers below" -> "layers in blend modes NERDS Vector doesn't have ({modes}) were merged with the layers belo"
+rust  crates/engine/src/cmd/fileio/save.rs:137  'VectorCraft Templates' -> 'NERDS Vector Templates'
+rust  crates/engine/src/cmd/fileio/save.rs:581  '{} keeps the artwork but not everything a VectorCraft document holds (editable effects, sy' -> '{} keeps the artwork but not everything a NERDS Vector document holds (editable effects, s'
+rust  crates/engine/src/cmd/fileio/save.rs:707  'saved without PDF content: VectorCraft opens it as before, other apps show empty pages' -> 'saved without PDF content: NERDS Vector opens it as before, other apps show empty pages'
+rust  crates/engine/src/cmd/fileio/save.rs:710  'saved without PDF content: VectorCraft and apps that read its editing data open it, other ' -> 'saved without PDF content: NERDS Vector and apps that read its editing data open it, other'
+rust  crates/engine/src/cmd/fileio/save.rs:1376  "{path?, format?: vectorcraft|template|pdf|svg|svgz|ai|eps (default: the path's extension, " -> "{path?, format?: vectorcraft|template|pdf|svg|svgz|ai|eps (default: the path's extension, "
+rust  crates/engine/src/cmd/fileio/svg.rs:57  'embed the native document in <metadata> so VectorCraft reopens the SVG with nothing lost' -> 'embed the native document in <metadata> so NERDS Vector reopens the SVG with nothing lost'
+rust  crates/engine/src/cmd/findfiles/walk.rs:29  "VectorCraft doesn't search the Shared or Public folder in Users" -> "NERDS Vector doesn't search the Shared or Public folder in Users"
+rust  crates/engine/src/cmd/findfiles/walk.rs:30  "VectorCraft doesn't search other apps' or the system's folders" -> "NERDS Vector doesn't search other apps' or the system's folders"
+rust  crates/engine/src/cmd/findfiles/walk.rs:445  "VectorCraft doesn't search the Shared or Public folder in Users: {path}" -> "NERDS Vector doesn't search the Shared or Public folder in Users: {path}"
+rust  crates/engine/src/cmd/findfiles/walk.rs:446  "VectorCraft doesn't search other apps' or the system's folders: {path}" -> "NERDS Vector doesn't search other apps' or the system's folders: {path}"
+rust  crates/engine/src/cmd/fontfiles.rs:71  '{files: [paths the last text.findFontFiles search found] (1 to 1000)} copy the font files ' -> '{files: [paths the last text.findFontFiles search found] (1 to 1000)} copy the font files '
+rust  crates/engine/src/cmd/fontfiles.rs:326  "VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it" -> "NERDS Vector's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it"
+rust  crates/engine/src/cmd/fonts.rs:61  '{family (any of its names), limit?: whole number 1..100000 (default: all)} → {family: the ' -> '{family (any of its names), limit?: whole number 1..100000 (default: all)} → {family: the '
+rust  crates/engine/src/cmd/gradient.rs:27  "{stroke?: bool (default: the targeted item's kind, else the active proxy), kind?: linear|r" -> "{stroke?: bool (default: the targeted item's kind, else the active proxy), kind?: linear|r"
+rust  crates/engine/src/cmd/help.rs:27  'VectorCraft on getartcraft.com' -> 'NERDS Vector on getartcraft.com'
+rust  crates/engine/src/cmd/help.rs:28  'VectorCraft on GitHub' -> 'NERDS Vector on GitHub'
+rust  crates/engine/src/cmd/importmatches.rs:57  '{matches: [{kind: name|key|modifiers, name: as the file writes it (codes in decimal), targ' -> '{matches: [{kind: name|key|modifiers, name: as the file writes it (codes in decimal), targ'
+rust  crates/engine/src/cmd/links.rs:120  '{id?: an embedded image (default: the one selected), path?, ids?: [image ids] (instead of ' -> '{id?: an embedded image (default: the one selected), path?, ids?: [image ids] (instead of '
+kept  crates/engine/src/cmd/links.rs:2589  _ => "VectorCraft",
+rust  crates/engine/src/cmd/live/commands.rs:157  '{ids?, style?: arc|arcLower|arcUpper|arch|bulge|shellLower|shellUpper|flag|wave|fish|rise|' -> '{ids?, style?: arc|arcLower|arcUpper|arch|bulge|shellLower|shellUpper|flag|wave|fish|rise|'
+rust  crates/engine/src/cmd/newdoc.rs:84  '{name: a built-in category of file.newPresets (not Recent or Saved)} give the active docum' -> '{name: a built-in category of file.newPresets (not Recent or Saved)} give the active docum'
+rust  crates/engine/src/cmd/panelcmds.rs:71  '{ids?|id?, kerning?: 1/1000 em|\\"auto\\"|\\"optical\\", baselineShift?: pt, hScale?: %, vScal' -> '{ids?|id?, kerning?: 1/1000 em|\\"auto\\"|\\"optical\\", baselineShift?: pt, hScale?: %, vScal'
+rust  crates/engine/src/cmd/pathops.rs:193  '{strayPoints?: true, unpaintedObjects?: true, emptyTextPaths?: true, hairlineSlivers?: fal' -> '{strayPoints?: true, unpaintedObjects?: true, emptyTextPaths?: true, hairlineSlivers?: fal'
+rust  crates/engine/src/cmd/pdfcmds.rs:40  '{} → {presets: [{name, builtIn, supported (the writer produces its standard), description,' -> '{} → {presets: [{name, builtIn, supported (the writer produces its standard), description,'
+rust  crates/engine/src/cmd/pdfcmds.rs:49  '{name?: (default: a new \\"PDF Preset N\\"), newName?: rename it, description?, preset?: the' -> '{name?: (default: a new \\"PDF Preset N\\"), newName?: rename it, description?, preset?: the'
+rust  crates/engine/src/cmd/place.rs:91  "{path | name | dataBase64 (a file's path, or its name with its bytes), link?: true (a rast" -> "{path | name | dataBase64 (a file's path, or its name with its bytes), link?: true (a rast"
+rust  crates/engine/src/cmd/place.rs:100  "{path | name | dataBase64 (a file's path, or its name with its bytes), page?, crop?, passw" -> "{path | name | dataBase64 (a file's path, or its name with its bytes), page?, crop?, passw"
+rust  crates/engine/src/cmd/place.rs:118  '{paths?: [path…], files?: [{name, dataBase64}…], link?, template?, page?, crop?, text?, dx' -> '{paths?: [path…], files?: [{name, dataBase64}…], link?, template?, page?, crop?, text?, dx'
+rust  crates/engine/src/cmd/place.rs:244  "can't place `{name}`: not a format VectorCraft reads (see document.formats)" -> "can't place `{name}`: not a format NERDS Vector reads (see document.formats)"
+rust  crates/engine/src/cmd/place/doc.rs:211  "the Word document was saved by Word 6.0 or Word 95, which VectorCraft doesn't read; save i" -> "the Word document was saved by Word 6.0 or Word 95, which NERDS Vector doesn't read; save "
+rust  crates/engine/src/cmd/place/doc.rs:223  "the Word document was last saved with fast save, which VectorCraft doesn't read; save it a" -> "the Word document was last saved with fast save, which NERDS Vector doesn't read; save it "
+rust  crates/engine/src/cmd/place/document.rs:161  "`{file}` isn't a VectorCraft document, a PDF or a PDF-compatible .ai file" -> "`{file}` isn't a NERDS Vector document, a PDF or a PDF-compatible .ai file"
+rust  crates/engine/src/cmd/place/docx.rs:134  "the Word document's package uses ZIP64 records, which VectorCraft doesn't read" -> "the Word document's package uses ZIP64 records, which NERDS Vector doesn't read"
+rust  crates/engine/src/cmd/place/docx.rs:136  "`{name}` in the Word document uses compression method {m}, which VectorCraft doesn't read" -> "`{name}` in the Word document uses compression method {m}, which NERDS Vector doesn't read"
+rust  crates/engine/src/cmd/plugin.rs:2448  "{path: a .wasm file or a JavaScript plug-in's .vcplugin manifest (read with the .js file i" -> "{path: a .wasm file or a JavaScript plug-in's .vcplugin manifest (read with the .js file i"
+rust  crates/engine/src/cmd/prefscmds.rs:377  'VectorCraft Title Bar on Every Desktop' -> 'NERDS Vector Title Bar on Every Desktop'
+rust  crates/engine/src/cmd/prefscmds.rs:913  'the file was saved by a newer version of VectorCraft (version {v})' -> 'the file was saved by a newer version of NERDS Vector (version {v})'
+rust  crates/engine/src/cmd/recolor.rs:82  '{map: rows [{from, to, …}] or {current: new} as recolor.apply, weights?: [numbers ≥ 0, one' -> '{map: rows [{from, to, …}] or {current: new} as recolor.apply, weights?: [numbers ≥ 0, one'
+rust  crates/engine/src/cmd/recovery.rs:1464  '`{f}` belongs to a VectorCraft that is running' -> '`{f}` belongs to a NERDS Vector that is running'
+rust  crates/engine/src/cmd/recovery.rs:1616  '{} the recovery copies in the store → {copies: [{file (\\"<area>/<name>\\"), title, path (th' -> '{} the recovery copies in the store → {copies: [{file (\\"<area>/<name>\\"), title, path (th'
+rust  crates/engine/src/cmd/recovery.rs:1625  "{file?} open a copy left behind by a crash (default: every one; a running VectorCraft's co" -> "{file?} open a copy left behind by a crash (default: every one; a running NERDS Vector's c"
+rust  crates/engine/src/cmd/recovery.rs:1634  '{file?} delete a copy left behind by a crash (default: every one; copies of open documents' -> '{file?} delete a copy left behind by a crash (default: every one; copies of open documents'
+rust  crates/engine/src/cmd/retype.rs:51  '{fonts?: [family…], tolerance?: 0..0.05 (default 0: exact matches only), installed?: bool}' -> '{fonts?: [family…], tolerance?: 0..0.05 (default 0: exact matches only), installed?: bool}'
+rust  crates/engine/src/cmd/scripts.rs:35  "{path?: a script file (.js, .mjs or .jsx) | source?: the script's text (exactly one of the" -> "{path?: a script file (.js, .mjs or .jsx) | source?: the script's text (exactly one of the"
+rust  crates/engine/src/cmd/scripts.rs:53  '{} the named engines (#targetengine) this session keeps, in the order they were made: a na' -> '{} the named engines (#targetengine) this session keeps, in the order they were made: a na'
+rust  crates/engine/src/cmd/scripts.rs:71  "{} the Script Console's lines, oldest first: each run's start, its $.write and $.writeln o" -> "{} the Script Console's lines, oldest first: each run's start, its $.write and $.writeln o"
+rust  crates/engine/src/cmd/scripts.rs:89  '{} list the .js, .mjs and .jsx files of the Scripts folder next to the settings, which Fil' -> '{} list the .js, .mjs and .jsx files of the Scripts folder next to the settings, which Fil'
+rust  crates/engine/src/cmd/scripts.rs:98  '{reason: launch|menu (launch: the app starting; menu: before a script chosen from File › S' -> '{reason: launch|menu (launch: the app starting; menu: before a script chosen from File › S'
+rust  crates/engine/src/cmd/select.rs:214  "{width?: pt 0.001..3 (0.03 mm, VectorCraft's own default)} select, in the document or insi" -> "{width?: pt 0.001..3 (0.03 mm, NERDS Vector's own default)} select, in the document or ins"
+rust  crates/engine/src/cmd/shortcutset.rs:38  "This shortcut file is in a form VectorCraft can't read." -> "This shortcut file is in a form NERDS Vector can't read."
+rust  crates/engine/src/cmd/stylelib.rs:65  "{path? | data?: file text | dataBase64?, name?: file name (default: the path's)} load a .v" -> "{path? | data?: file text | dataBase64?, name?: file name (default: the path's)} load a .v"
+rust  crates/engine/src/cmd/svgfilter.rs:31  '{} → {filters: [{name, xml}…], defaults: [{name, xml, inDocument}…]} filters: the SVG filt' -> '{} → {filters: [{name, xml}…], defaults: [{name, xml, inDocument}…]} filters: the SVG filt'
+rust  crates/engine/src/cmd/swatchlib.rs:80  "{path? | data?: file text | dataBase64?, name?: file name (default: the path's)} load a .v" -> "{path? | data?: file text | dataBase64?, name?: file name (default: the path's)} load a .v"
+rust  crates/engine/src/cmd/swatchlib.rs:89  '{library: id or name of a loaded library (category \\"loaded\\", swatch.library.load)} copy ' -> '{library: id or name of a loaded library (category \\"loaded\\", swatch.library.load)} copy '
+rust  crates/engine/src/cmd/symbollib.rs:80  "{path? | data?: file text | dataBase64?, name?: file name (default: the path's)} load the " -> "{path? | data?: file text | dataBase64?, name?: file name (default: the path's)} load the "
+rust  crates/engine/src/cmd/textstyles.rs:155  "{path? | data?: file text | dataBase64?, name?: file name (default: the path's)} copy the " -> "{path? | data?: file text | dataBase64?, name?: file name (default: the path's)} copy the "
+rust  crates/engine/src/cmd/wireframe.rs:28  '{ids?: [..] (default: the selected objects)} replace each object that has a visible 3D eff' -> '{ids?: [..] (default: the selected objects)} replace each object that has a visible 3D eff'
+rust  crates/engine/src/script/dollar.rs:298  'VectorCraft script engine {version}' -> 'NERDS Vector script engine {version}'
+rust  crates/engine/src/script/dollar.rs:308  'VectorCraft' -> 'NERDS Vector'
+rust  crates/engine/src/script/files.rs:506  'VectorCraft Script {}-{n}' -> 'NERDS Vector Script {}-{n}'
+rust  crates/engine/src/store.rs:1536  "replacing the stored plug-in grants {}: VectorCraft didn't write them for this folder" -> "replacing the stored plug-in grants {}: NERDS Vector didn't write them for this folder"
+rust  crates/engine/src/store.rs:2503  'the stored plug-in grants {} were not written by VectorCraft for this folder: the plug-ins' -> 'the stored plug-in grants {} were not written by NERDS Vector for this folder: the plug-in'
+rust  crates/eps/src/ai_editing.rs:262  'VectorCraft, editing data for Illustrator' -> 'NERDS Vector, editing data for Illustrator'
+rust  crates/eps/src/import.rs:237  "it uses `{at}`, which VectorCraft's PostScript reader doesn't know" -> "it uses `{at}`, which NERDS Vector's PostScript reader doesn't know"
+rust  crates/eps/src/import.rs:399  "it draws nothing VectorCraft's PostScript reader can show" -> "it draws nothing NERDS Vector's PostScript reader can show"
+rust  crates/eps/src/import/ai/blend.rs:53  "a blend VectorCraft couldn't read as a live blend comes in as its drawn steps" -> "a blend NERDS Vector couldn't read as a live blend comes in as its drawn steps"
+rust  crates/eps/src/import/ai/brush.rs:622  "brushes VectorCraft can't read yet were left out of the Brushes panel ({n})" -> "brushes NERDS Vector can't read yet were left out of the Brushes panel ({n})"
+rust  crates/eps/src/import/ai/envelope.rs:46  "an envelope VectorCraft couldn't read as a live envelope comes in as its drawn art" -> "an envelope NERDS Vector couldn't read as a live envelope comes in as its drawn art"
+rust  crates/eps/src/import/ai/legacy_text.rs:47  "tab stops past VectorCraft's limits were left out" -> "tab stops past NERDS Vector's limits were left out"
+rust  crates/eps/src/import/ai/legacy_text.rs:58  "linked type areas past VectorCraft's limits were left out" -> "linked type areas past NERDS Vector's limits were left out"
+rust  crates/eps/src/import/ai/read/art.rs:547  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:551  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:558  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:664  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:668  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:699  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:725  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:729  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:733  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:738  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:743  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:747  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:825  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:842  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:846  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/art.rs:851  "an image VectorCraft can't read was left out" -> "an image NERDS Vector can't read was left out"
+rust  crates/eps/src/import/ai/read/document.rs:1258  "operators VectorCraft doesn't know ({})" -> "operators NERDS Vector doesn't know ({})"
+rust  crates/eps/src/import/ai/read/document.rs:1262  "it has {}, which VectorCraft doesn't read from it yet" -> "it has {}, which NERDS Vector doesn't read from it yet"
+rust  crates/eps/src/import/ai/read/types.rs:455  "non-native art (a placed PDF's content) that VectorCraft can't read is left out" -> "non-native art (a placed PDF's content) that NERDS Vector can't read is left out"
+rust  crates/eps/src/import/ate.rs:476  "tab stops past VectorCraft's limits were left out" -> "tab stops past NERDS Vector's limits were left out"
+rust  crates/eps/src/import/graphics.rs:70  'the file draws more than VectorCraft reads: the rest was left out' -> 'the file draws more than NERDS Vector reads: the rest was left out'
+rust  crates/eps/src/import/native/build.rs:1108  "operators VectorCraft doesn't know ({})" -> "operators NERDS Vector doesn't know ({})"
+rust  crates/eps/src/import/native/build.rs:1111  "it has {}, which VectorCraft doesn't read from it yet" -> "it has {}, which NERDS Vector doesn't read from it yet"
+rust  crates/eps/src/import/native/slots.rs:8  "text objects of kinds VectorCraft doesn't read from the file's text document yet are left " -> "text objects of kinds NERDS Vector doesn't read from the file's text document yet are left"
+rust  crates/eps/src/legacy_ai.rs:230  '%%Creator: VectorCraft {}' -> '%%Creator: NERDS Vector {}'
+rust  crates/eps/src/lib.rs:293  '%%Creator: VectorCraft {}' -> '%%Creator: NERDS Vector {}'
+rust  crates/format/src/lib.rs:100  'not a VectorCraft file: {0}' -> 'not a NERDS Vector file: {0}'
+rust  crates/format/src/lib.rs:102  'file version {0} is newer than this VectorCraft supports ({VERSION})' -> 'file version {0} is newer than this NERDS Vector supports ({VERSION})'
+rust  crates/format/src/lib.rs:106  "can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}" -> "can't save version {0}: NERDS Vector writes versions {MIN_VERSION} to {VERSION}"
+rust  crates/format/src/lib.rs:110  'the compressed file unpacks to more than VectorCraft reads ({} MB of document, {} MB per i' -> 'the compressed file unpacks to more than NERDS Vector reads ({} MB of document, {} MB per '
+rust  crates/format/src/lib.rs:374  'VectorCraft {}' -> 'NERDS Vector {}'
+rust  crates/format/src/lib.rs:1388  'VectorCraft 0.20.0' -> 'NERDS Vector 0.20.0'
+rust  crates/format/src/lib.rs:1388  'VectorCraft 0.9.12' -> 'NERDS Vector 0.9.12'
+kept  crates/format/src/lib.rs:1388  for g in [Some("VectorCraft 0.20.0"), Some("VectorCraft 0.9.12"), Some("DrawCraft 0.1.0"), Some("VectorCraft"), None] {
+rust  crates/format/src/lib.rs:1391  'VectorCraft 0.21.0' -> 'NERDS Vector 0.21.0'
+rust  crates/format/src/lib.rs:1391  'VectorCraft 0.21.3' -> 'NERDS Vector 0.21.3'
+rust  crates/format/src/lib.rs:1391  'VectorCraft 1.0.0' -> 'NERDS Vector 1.0.0'
+rust  crates/format/src/lib.rs:1397  'VectorCraft 0.21.0' -> 'NERDS Vector 0.21.0'
+rust  crates/format/src/lib.rs:1399  '"generator":"VectorCraft 0.21.0"' -> '"generator":"NERDS Vector 0.21.0"'
+rust  crates/format/src/lib.rs:1403  'VectorCraft 0.20.0' -> 'NERDS Vector 0.20.0'
+rust  crates/mcp/src/backend.rs:80  'VectorCraft app at {} is not reachable: {e}; `{method}`: nothing was sent' -> 'NERDS Vector app at {} is not reachable: {e}; `{method}`: nothing was sent'
+rust  crates/mcp/src/backend.rs:83  'VectorCraft app at {} is not reachable; `{method}`: nothing was sent' -> 'NERDS Vector app at {} is not reachable; `{method}`: nothing was sent'
+rust  crates/mcp/src/backend.rs:100  'VectorCraft app at {addr}: `{method}` cancelled; the app may still finish what it was aske' -> 'NERDS Vector app at {addr}: `{method}` cancelled; the app may still finish what it was ask'
+rust  crates/mcp/src/backend.rs:102  'VectorCraft app at {addr}: `{method}` failed: {e}; operation may have completed; inspect s' -> 'NERDS Vector app at {addr}: `{method}` failed: {e}; operation may have completed; inspect '
+rust  crates/mcp/src/prompts.rs:158  '\\\r\nDesign a poster in VectorCraft.\r\n\r\nBrief: {brief}\r\nPalette: {palette}\r\nWording: {text}\r' -> '\\\r\nDesign a poster in NERDS Vector.\r\n\r\nBrief: {brief}\r\nPalette: {palette}\r\nWording: {text}'
+rust  crates/mcp/src/prompts.rs:210  '\\\r\nDraw a set of {count} icons of {subject} in VectorCraft, {detail}.\r\n\r\nCoordinates are p' -> '\\\r\nDraw a set of {count} icons of {subject} in NERDS Vector, {detail}.\r\n\r\nCoordinates are '
+rust  crates/mcp/src/prompts.rs:253  '\\\r\nRecolour the current selection in VectorCraft with {palette}, using the `{method}` reco' -> '\\\r\nRecolour the current selection in NERDS Vector with {palette}, using the `{method}` rec'
+rust  crates/mcp/src/prompts.rs:291  '\\\r\nTrace the image at {path} in VectorCraft with the \\"{preset}\\" preset, then style the r' -> '\\\r\nTrace the image at {path} in NERDS Vector with the \\"{preset}\\" preset, then style the '
+rust  crates/mcp/src/prompts.rs:352  '\\\r\nExport the document in VectorCraft to {formats}, into {directory}, at {scale} pixels pe' -> '\\\r\nExport the document in NERDS Vector to {formats}, into {directory}, at {scale} pixels p'
+rust  crates/mcp/src/prompts.rs:397  '\\\r\nCheck spelling in VectorCraft for {scope}, then {action}.\r\n\r\nMethod:\r\n1. inspect_docume' -> '\\\r\nCheck spelling in NERDS Vector for {scope}, then {action}.\r\n\r\nMethod:\r\n1. inspect_docum'
+rust  crates/mcp/src/prompts.rs:430  '\\\r\nSet up {kind} variables in VectorCraft from {source}.\r\n\r\nMethod:\r\n1. inspect_document a' -> '\\\r\nSet up {kind} variables in NERDS Vector from {source}.\r\n\r\nMethod:\r\n1. inspect_document '
+rust  crates/mcp/src/prompts.rs:460  '\\\r\nPerform this Path Tools task in VectorCraft: {task}.\r\n\r\nMethod:\r\n1. command_list with f' -> '\\\r\nPerform this Path Tools task in NERDS Vector: {task}.\r\n\r\nMethod:\r\n1. command_list with '
+rust  crates/mcp/src/server.rs:90  'VectorCraft is a professional vector illustration app. Coordinates are \\\r\npoints in docume' -> 'NERDS Vector is a professional vector illustration app. Coordinates are \\\r\npoints in docum'
+kept  crates/mcp/src/server.rs:453  "serverInfo": {"name": "vectorcraft", "title": "VectorCraft", "version": env!("CARGO_PKG_VERSION")},
+rust  crates/mcp/src/tools/definitions.rs:164  'List VectorCraft commands (id, label, menu path, shortcut, parameter description, enabled ' -> 'List NERDS Vector commands (id, label, menu path, shortcut, parameter description, enabled'
+rust  crates/mcp/src/tools/definitions.rs:174  'Execute any VectorCraft command by id with JSON params (see list_commands for ids and para' -> 'Execute any NERDS Vector command by id with JSON params (see list_commands for ids and par'
+rust  crates/mcp/src/tools/definitions.rs:384  "Save the active document with the engine's document.save: by default to its own file in it" -> "Save the active document with the engine's document.save: by default to its own file in it"
+rust  crates/mcp/src/ui_catalog.rs:206  '{name: \\"VectorCraft Defaults\\" | \\"Classic Defaults\\"} (names of earlier versions are acc' -> '{name: \\"NERDS Vector Defaults\\" | \\"Classic Defaults\\"} (names of earlier versions are ac'
+rust  crates/mcp/src/ui_catalog.rs:1048  'About VectorCraft' -> 'About NERDS Vector'
+rust  crates/mcp/src/ui_catalog.rs:1059  'VectorCraft Help…' -> 'NERDS Vector Help…'
+rust  crates/mcp/src/ui_catalog.rs:1061  "{query?: string (at most 1024 characters, VectorCraft's limit)} show the Help panel withou" -> "{query?: string (at most 1024 characters, NERDS Vector's limit)} show the Help panel witho"
+rust  crates/mcp/src/ui_catalog.rs:1067  "{query: string (at most 1024 characters, VectorCraft's limit)} search tools, menu commands" -> "{query: string (at most 1024 characters, NERDS Vector's limit)} search tools, menu command"
+rust  crates/mcp/src/ui_catalog.rs:1080  '{} open the Safe Mode dialog (dialog `safeMode`): whether VectorCraft is in Safe Mode, and' -> '{} open the Safe Mode dialog (dialog `safeMode`): whether NERDS Vector is in Safe Mode, an'
+rust  crates/mcp/src/ui_catalog.rs:1088  'Quit VectorCraft' -> 'Quit NERDS Vector'
+rust  crates/mcp/src/ui_catalog.rs:1123  '{} or {stroke?: bool (default: the active proxy), picker?: bool (the open Color Picker ins' -> '{} or {stroke?: bool (default: the active proxy), picker?: bool (the open Color Picker ins'
+rust  crates/mcp/src/ui_catalog.rs:1666  '{name?: a saved preset to edit | preset?: the preset a new one starts from (default Vector' -> '{name?: a saved preset to edit | preset?: the preset a new one starts from (default NERDS '
+rust  crates/mcp/src/ui_catalog.rs:1825  '{speed?: accelerated|step|pause, seconds?: 1-60} set how the Actions panel plays actions: ' -> '{speed?: accelerated|step|pause, seconds?: 1-60} set how the Actions panel plays actions: '
+rust  crates/mcp/src/ui_catalog.rs:1849  '{set?: index, action?: index, step?: index, command, params?: object} insert the command o' -> '{set?: index, action?: index, step?: index, command, params?: object} insert the command o'
+kept  crates/metafile/src/encode.rs:15  Kind::Emf => write::emf(&ops, region, "VectorCraft", title).ok_or_else(invalid),
+rust  crates/metafile/src/import/picture.rs:757  "{n} record{} of kinds VectorCraft doesn't read {} skipped" -> "{n} record{} of kinds NERDS Vector doesn't read {} skipped"
+rust  crates/metafile/src/import/picture.rs:1102  'the picture draws nothing VectorCraft reads' -> 'the picture draws nothing NERDS Vector reads'
+rust  crates/pdf/src/editing.rs:26  'VectorCraft editing data; page hash ' -> 'NERDS Vector editing data; page hash '
+rust  crates/pdf/src/editing.rs:48  'the PDF editing attachment is too large. Save the document in VectorCraft format to keep i' -> 'the PDF editing attachment is too large. Save the document in NERDS Vector format to keep '
+kept  crates/pdf/src/export/writer.rs:105  creator: "VectorCraft".into(),
+kept  crates/pdf/src/export/writer.rs:106  producer: "VectorCraft".into(),
+kept  crates/pdf/src/lib.rs:107  pub const APP: &str = "VectorCraft";
+rust  crates/plugins/example/src/lib.rs:11  '{\r\n  "id": "org.vectorcraft.example.desaturate",\r\n  "name": "Desaturate",\r\n  "version": "1' -> '{\r\n  "id": "org.vectorcraft.example.desaturate",\r\n  "name": "Desaturate",\r\n  "version": "1'
+rust  crates/plugins/src/lib.rs:108  "Safe Mode is on: plug-ins don't load or run until VectorCraft starts normally" -> "Safe Mode is on: plug-ins don't load or run until NERDS Vector starts normally"
+rust  crates/svg/src/import/files.rs:446  'is not an image VectorCraft reads' -> 'is not an image NERDS Vector reads'
+rust  crates/testkit/src/ai.rs:18  '{PS_HEADER}\\n%%Creator: VectorCraft tests\\n%%BoundingBox: {a0} {a1} {a2} {a3}\\n%%HiResBoun' -> '{PS_HEADER}\\n%%Creator: NERDS Vector tests\\n%%BoundingBox: {a0} {a1} {a2} {a3}\\n%%HiResBou'
+rust  crates/testkit/src/ai.rs:309  '{PS_HEADER} EPSF-3.0\\n%%Creator: VectorCraft tests\\n%%BoundingBox: 0 0 200 100\\n%%HiResBou' -> '{PS_HEADER} EPSF-3.0\\n%%Creator: NERDS Vector tests\\n%%BoundingBox: 0 0 200 100\\n%%HiResBo'
+kept  crates/testkit/src/fixtures.rs:147  let tx = id_of(&exec(&mut s, "text.create", json!({"x": 250, "y": 300, "text": "VectorCraft", "size": 30})));
+rust  crates/ui-egui/src/canvas/home.rs:55  'Welcome to VectorCraft' -> 'Welcome to NERDS Vector'
+rust  crates/ui-egui/src/chrome.rs:100  'VectorCraft' -> 'NERDS Vector'
+rust  crates/ui-egui/src/chrome.rs:144  'VectorCraft' -> 'NERDS Vector'
+rust  crates/ui-egui/src/community.rs:34  'VectorCraft on getartcraft.com' -> 'NERDS Vector on getartcraft.com'
+rust  crates/ui-egui/src/credits.rs:73  'Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Ic' -> 'Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Ic'
+rust  crates/ui-egui/src/dialogs/composite_fonts/sample.rs:58  'VectorCraft Composite Sample' -> 'NERDS Vector Composite Sample'
+rust  crates/ui-egui/src/dialogs/missing_fonts.rs:280  'VectorCraft copies the fonts to {folder}.' -> 'NERDS Vector copies the fonts to {folder}.'
+rust  crates/ui-egui/src/dialogs/place.rs:172  'VectorCraft documents: one locked object, updated when the file changes.' -> 'NERDS Vector documents: one locked object, updated when the file changes.'
+rust  crates/ui-egui/src/dialogs/preview_folders.rs:9  'VectorCraft Save for Web' -> 'NERDS Vector Save for Web'
+rust  crates/ui-egui/src/dialogs/safe_mode.rs:113  'The last launch of VectorCraft stopped while the plug-in {name} was loading. It may not be' -> 'The last launch of NERDS Vector stopped while the plug-in {name} was loading. It may not b'
+rust  crates/ui-egui/src/dialogs/safe_mode.rs:119  'The last launch of VectorCraft stopped while these plug-ins were loading. Any one of them,' -> 'The last launch of NERDS Vector stopped while these plug-ins were loading. Any one of them'
+rust  crates/ui-egui/src/dialogs/safe_mode.rs:173  'VectorCraft is in Safe Mode: no plug-ins load or run until it starts normally.' -> 'NERDS Vector is in Safe Mode: no plug-ins load or run until it starts normally.'
+rust  crates/ui-egui/src/dialogs/save_options.rs:290  'VectorCraft {release} and later (version {n})' -> 'NERDS Vector {release} and later (version {n})'
+kept  crates/ui-egui/src/dialogs/screen_formats.rs:52  ("VectorCraft", "vectorcraft", None, false),
+kept  crates/ui-egui/src/dialogs/screen_formats.rs:56  ["PNG", "PNG 8", "JPG 100", "JPG 80", "JPG 50", "WebP", "GIF", "TIFF", "SVG", "PDF", "PDF Print", "EPS", "AI", "VectorCraft"];
+rust  crates/ui-egui/src/dialogs/script_check.rs:245  'VectorCraft read this script without running it.' -> 'NERDS Vector read this script without running it.'
+rust  crates/ui-egui/src/dialogs/script_run.rs:674  'VectorCraft read this script without running it.' -> 'NERDS Vector read this script without running it.'
+rust  crates/ui-egui/src/dialogs/svg_options.rs:34  'VectorCraft SVG Preview' -> 'NERDS Vector SVG Preview'
+rust  crates/ui-egui/src/hang_beacon.rs:319  'VectorCraft hang report input' -> 'NERDS Vector hang report input'
+rust  crates/ui-egui/src/hang_beacon.rs:327  'VectorCraft hang report hand-off' -> 'NERDS Vector hang report hand-off'
+rust  crates/ui-egui/src/io/save.rs:873  "Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that f" -> "Opening it left out what NERDS Vector can't read yet ({what}), so replacing it loses that "
+kept  crates/ui-egui/src/menus/entries.rs:63  const NOT_INSERTED_MENUS: [&str; 4] = ["VectorCraft", "File", "Window", "Help"];
+rust  crates/ui-egui/src/menus/model.rs:26  'VectorCraft' -> 'NERDS Vector'
+rust  crates/ui-egui/src/menus/model.rs:30  'Hide VectorCraft' -> 'Hide NERDS Vector'
+kept  crates/ui-egui/src/menus/model.rs:203  "VectorCraft" => MenuRole::App,
+rust  crates/ui-egui/src/menus/native.rs:55  'menu: {} is {} on macOS and {} in VectorCraft, which keeps it' -> 'menu: {} is {} on macOS and {} in NERDS Vector, which keeps it'
+kept  crates/ui-egui/src/menus/tree.rs:61  "VectorCraft",
+rust  crates/ui-egui/src/menus/tree.rs:835  'VectorCraft on getartcraft.com' -> 'NERDS Vector on getartcraft.com'
+rust  crates/ui-egui/src/menus/tree.rs:836  'VectorCraft on GitHub' -> 'NERDS Vector on GitHub'
+rust  crates/ui-egui/src/menus/tree.rs:838  'VectorCraft Help…' -> 'NERDS Vector Help…'
+rust  crates/ui-egui/src/menus/tree.rs:843  'About VectorCraft' -> 'About NERDS Vector'
+rust  crates/ui-egui/src/menus/tree.rs:929  'About VectorCraft' -> 'About NERDS Vector'
+rust  crates/ui-egui/src/menus/ui_commands.rs:207  '{name: \\"VectorCraft Defaults\\" | \\"Classic Defaults\\"} (names of earlier versions are acc' -> '{name: \\"NERDS Vector Defaults\\" | \\"Classic Defaults\\"} (names of earlier versions are ac'
+rust  crates/ui-egui/src/menus/ui_commands.rs:1049  'About VectorCraft' -> 'About NERDS Vector'
+rust  crates/ui-egui/src/menus/ui_commands.rs:1060  'VectorCraft Help…' -> 'NERDS Vector Help…'
+rust  crates/ui-egui/src/menus/ui_commands.rs:1062  "{query?: string (at most 1024 characters, VectorCraft's limit)} show the Help panel withou" -> "{query?: string (at most 1024 characters, NERDS Vector's limit)} show the Help panel witho"
+rust  crates/ui-egui/src/menus/ui_commands.rs:1068  "{query: string (at most 1024 characters, VectorCraft's limit)} search tools, menu commands" -> "{query: string (at most 1024 characters, NERDS Vector's limit)} search tools, menu command"
+rust  crates/ui-egui/src/menus/ui_commands.rs:1081  '{} open the Safe Mode dialog (dialog `safeMode`): whether VectorCraft is in Safe Mode, and' -> '{} open the Safe Mode dialog (dialog `safeMode`): whether NERDS Vector is in Safe Mode, an'
+rust  crates/ui-egui/src/menus/ui_commands.rs:1089  'Quit VectorCraft' -> 'Quit NERDS Vector'
+rust  crates/ui-egui/src/menus/ui_commands.rs:1124  '{} or {stroke?: bool (default: the active proxy), picker?: bool (the open Color Picker ins' -> '{} or {stroke?: bool (default: the active proxy), picker?: bool (the open Color Picker ins'
+rust  crates/ui-egui/src/menus/ui_commands.rs:1667  '{name?: a saved preset to edit | preset?: the preset a new one starts from (default Vector' -> '{name?: a saved preset to edit | preset?: the preset a new one starts from (default NERDS '
+rust  crates/ui-egui/src/menus/ui_commands.rs:1826  '{speed?: accelerated|step|pause, seconds?: 1-60} set how the Actions panel plays actions: ' -> '{speed?: accelerated|step|pause, seconds?: 1-60} set how the Actions panel plays actions: '
+rust  crates/ui-egui/src/menus/ui_commands.rs:1850  '{set?: index, action?: index, step?: index, command, params?: object} insert the command o' -> '{set?: index, action?: index, step?: index, command, params?: object} insert the command o'
+rust  crates/ui-egui/src/original_editor.rs:136  'PhotoCraft' -> 'NERDS Photo'
+kept  crates/ui-egui/src/original_editor.rs:138  default = chosen.is_some() && Button::new("PhotoCraft").enabled(enabled).show(ui).clicked();
+rust  crates/ui-egui/src/os_window.rs:25  'VectorCraft' -> 'NERDS Vector'
+rust  crates/ui-egui/src/os_window.rs:26  'VectorCraft Nightly' -> 'NERDS Vector Nightly'
+rust  crates/ui-egui/src/panel_docking.rs:422  'ui.dock `{operation}` is not available in VectorCraft' -> 'ui.dock `{operation}` is not available in NERDS Vector'
+rust  crates/ui-egui/src/panels/actions/files.rs:282  'the action set file needs a later version of VectorCraft' -> 'the action set file needs a later version of NERDS Vector'
+kept  crates/ui-egui/src/panels/discover.rs:139  if !cfg!(target_os = "macos") && entry.path.first().is_some_and(|title| title == "VectorCraft") {
+rust  crates/ui-egui/src/panels/learn/catalog.rs:64  'Best of VectorCraft' -> 'Best of NERDS Vector'
+rust  crates/ui-egui/src/prefs_dialog.rs:359  'VectorCraft Preferences.json' -> 'NERDS Vector Preferences.json'
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:23  'Runs the scripts in the Startup Scripts folder when VectorCraft starts and before each scr' -> 'Runs the scripts in the Startup Scripts folder when NERDS Vector starts and before each sc'
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:184  'With this on, guides are locked when VectorCraft starts; changing this option locks or unl' -> 'With this on, guides are locked when NERDS Vector starts; changing this option locks or un'
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:194  'The distance between major gridlines, in every open document and in new ones; a VectorCraf' -> 'The distance between major gridlines, in every open document and in new ones; a NERDS Vect'
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:255  'The first scratch disk choice: Startup, None or a folder path; VectorCraft stores it but d' -> 'The first scratch disk choice: Startup, None or a folder path; NERDS Vector stores it but '
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:256  'The second scratch disk choice: Startup, None or a folder path; VectorCraft stores it but ' -> 'The second scratch disk choice: Startup, None or a folder path; NERDS Vector stores it but'
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:277  "From the next start, the system draws the window's title bar where VectorCraft would other" -> "From the next start, the system draws the window's title bar where NERDS Vector would othe"
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:281  "From the next start, VectorCraft draws the window's title bar even where the desktop would" -> "From the next start, NERDS Vector draws the window's title bar even where the desktop woul"
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:284  'The tool pointers VectorCraft draws grow and shrink with UI Scaling; off, they keep their ' -> 'The tool pointers NERDS Vector draws grow and shrink with UI Scaling; off, they keep their'
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:310  'How many worker threads draw the artwork; -1 uses one fewer than the cores VectorCraft may' -> 'How many worker threads draw the artwork; -1 uses one fewer than the cores NERDS Vector ma'
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:333  "On the desktop, the folder recovery copies are kept in; leave it blank for VectorCraft's o" -> "On the desktop, the folder recovery copies are kept in; leave it blank for NERDS Vector's "
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:338  'Open Recent Files and the Home screen list at most this many recent files; 0 lists none, a' -> 'Open Recent Files and the Home screen list at most this many recent files; 0 lists none, a'
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:359  'On the desktop, the folder New from Template… and Save as Template… start in; leave it bla' -> 'On the desktop, the folder New from Template… and Save as Template… start in; leave it bla'
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:363  "Edit Original opens a linked file in the system's default app for its type; off, a linked " -> "Edit Original opens a linked file in the system's default app for its type; off, a linked "
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:367  'A file saved by an older VectorCraft version opens with [Converted] after its name, and Sa' -> 'A file saved by an older NERDS Vector version opens with [Converted] after its name, and S'
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:371  'VectorCraft files and templates are saved compressed, so they are smaller, unless a save s' -> 'NERDS Vector files and templates are saved compressed, so they are smaller, unless a save '
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:379  'VectorCraft stores this choice, but Copy and Cut do not use a legacy vector clipboard form' -> 'NERDS Vector stores this choice, but Copy and Cut do not use a legacy vector clipboard for'
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:382  'Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; Vect' -> 'Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; NERD'
+rust  crates/ui-egui/src/prefs_dialog/descriptions.rs:386  'Keep Formatting keeps the styles of text copied from VectorCraft type when it is pasted in' -> 'Keep Formatting keeps the styles of text copied from NERDS Vector type when it is pasted i'
+rust  crates/ui-egui/src/prefs_dialog/model.rs:63  'Applies the next time VectorCraft starts.' -> 'Applies the next time NERDS Vector starts.'
+rust  crates/ui-egui/src/prefs_dialog/model.rs:155  "This desktop draws the window's title bar with this option on or off while VectorCraft Tit" -> "This desktop draws the window's title bar with this option on or off while NERDS Vector Ti"
+rust  crates/ui-egui/src/prefs_dialog/model.rs:261  'Edit Original with PhotoCraft' -> 'Edit Original with NERDS Photo'
+kept  crates/ui-egui/src/screen_color.rs:112  ScreenColorPicker::new(&mut app.screen_pick, "VectorCraft").show(ui);
+kept  crates/ui-egui/src/settings.rs:20  const FOLDER_NAME: &'static str = "VectorCraft";
+rust  crates/ui-egui/src/shortcut_editor.rs:28  'VectorCraft Defaults' -> 'NERDS Vector Defaults'
+rust  crates/ui-egui/src/shortcut_editor.rs:1025  'not a VectorCraft shortcut set (missing `overrides`)' -> 'not a NERDS Vector shortcut set (missing `overrides`)'
+rust  crates/ui-egui/src/shortcut_editor.rs:1089  'VectorCraft Shortcuts.{}' -> 'NERDS Vector Shortcuts.{}'
+rust  crates/ui-egui/src/shortcut_editor.rs:1250  'VectorCraft shortcut set' -> 'NERDS Vector shortcut set'
+rust  crates/ui-egui/src/shortcut_editor.rs:1677  'VectorCraft Shortcuts.json' -> 'NERDS Vector Shortcuts.json'
+rust  crates/ui-egui/src/state.rs:347  'VectorCraft Help…' -> 'NERDS Vector Help…'
+rust  crates/ui-egui/src/troubleshooting.rs:17  'The last session of VectorCraft stopped responding before it closed. Help › Copy Troublesh' -> 'The last session of NERDS Vector stopped responding before it closed. Help › Copy Troubles'
+rust  crates/ui-egui/src/updates_ui.rs:85  'VectorCraft Updates' -> 'NERDS Vector Updates'
+rust  crates/ui-egui/src/updates_ui.rs:86  "VectorCraft Nightly's updates come from ArtCraft Launcher." -> "NERDS Vector Nightly's updates come from ArtCraft Launcher."
+rust  crates/ui-egui/src/updates_ui.rs:101  'VectorCraft Updates' -> 'NERDS Vector Updates'
+i18n  crates/ui-egui/src/i18n/bg.tsv  (87 lines)
+i18n  crates/ui-egui/src/i18n/bs.tsv  (80 lines)
+i18n  crates/ui-egui/src/i18n/ca.tsv  (87 lines)
+i18n  crates/ui-egui/src/i18n/cs.tsv  (94 lines)
+i18n  crates/ui-egui/src/i18n/da.tsv  (95 lines)
+i18n  crates/ui-egui/src/i18n/de.tsv  (84 lines)
+i18n  crates/ui-egui/src/i18n/el.tsv  (87 lines)
+i18n  crates/ui-egui/src/i18n/es.tsv  (91 lines)
+i18n  crates/ui-egui/src/i18n/fi.tsv  (88 lines)
+i18n  crates/ui-egui/src/i18n/fr.tsv  (94 lines)
+i18n  crates/ui-egui/src/i18n/gu.tsv  (40 lines)
+i18n  crates/ui-egui/src/i18n/hi.tsv  (95 lines)
+i18n  crates/ui-egui/src/i18n/hu.tsv  (94 lines)
+i18n  crates/ui-egui/src/i18n/id.tsv  (87 lines)
+i18n  crates/ui-egui/src/i18n/it.tsv  (84 lines)
+i18n  crates/ui-egui/src/i18n/ja.tsv  (85 lines)
+i18n  crates/ui-egui/src/i18n/ka.tsv  (95 lines)
+i18n  crates/ui-egui/src/i18n/ko.tsv  (84 lines)
+i18n  crates/ui-egui/src/i18n/nl.tsv  (95 lines)
+i18n  crates/ui-egui/src/i18n/pl.tsv  (86 lines)
+i18n  crates/ui-egui/src/i18n/pt-br.tsv  (95 lines)
+i18n  crates/ui-egui/src/i18n/ru.tsv  (95 lines)
+i18n  crates/ui-egui/src/i18n/sv.tsv  (95 lines)
+i18n  crates/ui-egui/src/i18n/tr.tsv  (94 lines)
+i18n  crates/ui-egui/src/i18n/uk.tsv  (84 lines)
+i18n  crates/ui-egui/src/i18n/vi.tsv  (77 lines)
+i18n  crates/ui-egui/src/i18n/zh-hans.tsv  (95 lines)
+i18n  crates/ui-egui/src/i18n/zh-hant.tsv  (85 lines)
+win   packaging/windows/install-policy.json  (41 lines)
+win   packaging/windows/nightly-package-tests.ps1  (2 lines)
+win   packaging/windows/nightly.ps1  (2 lines)
+win   packaging/windows/package.ps1  (3 lines)
+win   packaging/windows/portable.txt  (5 lines)
+win   packaging/windows/vectorcraft.wxs  (9 lines)
+mac   packaging/macos/Info.plist.in  (5 lines)
+mac   packaging/macos/dmg/generate.py  (2 lines)
+mac   packaging/macos/package.sh  (6 lines)
